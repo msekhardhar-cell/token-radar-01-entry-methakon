@@ -15,7 +15,7 @@
 
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs'; // Added a comment for revision
 import { join } from 'node:path'; // Path module for joining paths
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath } from 'node:url'; // URL utility for file paths
 import { boardIssue, buildRadar, dataScript, parseSnapshot } from './lib/model.ts';
 import { buildDossier } from './vendor/makefun-board.ts';
 
